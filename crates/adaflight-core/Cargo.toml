@@ -1,0 +1,11 @@
+[package]
+name = "adaflight-core"
+version = "0.1.0"
+description = "Host-side Rust migration of the proved adaflight flight-control core"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
